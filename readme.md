@@ -1,0 +1,1 @@
+This was a project for the 2026 data science camp

@@ -1,0 +1,52 @@
+
+CompileItFromGentoo
+Penguin Morphology Analysis
+============================
+
+
+Research Question
+-----------------
+
+Which physical measurement is the strongest
+predictor of penguin body mass?
+
+
+Correlation Results
+-------------------
+
+bill_length_mm
+Pearson r: 0.589
+R²: 0.347
+
+bill_depth_mm
+Pearson r: -0.472
+R²: 0.223
+
+flipper_length_mm
+Pearson r: 0.873
+R²: 0.762
+
+
+Conclusion
+----------
+
+The strongest predictor of body mass was:
+
+flipper_length_mm
+
+with an R² value of:
+
+0.762
+
+
+This measurement explains the largest amount
+of variation in body mass among the tested
+physical features.
+
+The analysis compares multiple regression
+models instead of assuming one biological
+measurement is automatically superior.
+
+The generated visualizations show relationships
+between morphology, species differences, and
+body mass.
